@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a17">
+  <title>Pick Your Game — Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <p class="eyebrow">A LITTLE FRIENDLY COMPETITION</p>
+      <h1>Pick your game</h1>
+      <p class="subheading">Your best scores are saved in this browser.</p>
+    </header>
+
+    <section class="game-card" aria-label="Tic Tac Toe game">
+      <div class="art" aria-hidden="true">
+        <div class="art-board">
+          <span class="mark cyan">×</span><span></span><span class="mark pink">○</span>
+          <span></span><span class="mark cyan">×</span><span></span>
+          <span class="mark pink">○</span><span></span><span class="mark cyan">×</span>
+        </div>
+      </div>
+      <div class="card-content">
+        <span class="tag">2 Players · Easy</span>
+        <h2>Tic Tac Toe</h2>
+        <p class="description">Take turns with a friend and get three in a row.</p>
+        <button class="play-button" id="play-button"><span aria-hidden="true">▶</span> Play Now</button>
+      </div>
+    </section>
+
+    <section class="game-screen" id="game-screen" hidden aria-labelledby="game-title">
+      <div class="game-topline"><button class="back-button" id="back-button">← Back to games</button><span class="tag">2 Players · Easy</span></div>
+      <h2 id="game-title">Tic Tac Toe</h2>
+      <p class="status" id="status" aria-live="polite">Player X’s turn</p>
+      <div class="board" id="board" role="group" aria-label="Tic Tac Toe board"></div>
+      <div class="game-actions"><button class="secondary-button" id="reset-button">↻ Restart game</button></div>
+      <div class="score-strip" aria-label="Saved browser scores">
+        <div><span class="score-label"><b class="cyan">X</b> wins</span><strong id="x-score">0</strong></div>
+        <div><span class="score-label">Draws</span><strong id="draw-score">0</strong></div>
+        <div><span class="score-label"><b class="pink">O</b> wins</span><strong id="o-score">0</strong></div>
+      </div>
+      <p class="tip">Tip: the first player to line up three marks wins.</p>
+    </section>
+    <footer>Made for two players, right here in your browser.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
